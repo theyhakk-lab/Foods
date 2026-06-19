@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style type="text/css">
+    .with-scale{
+        width: 150px;
+        height: 100px;
+        padding: 10px;
+        margin-left: 100px;
+        background-color: rgb(202, 130, 117);
+        text-align: center;
+        border: 2px solid black;
+        /* overflow: scroll; */
+        margin: 200px;
+        
+
+    }
+    .with-scale:hover{
+        background-color: rgb(235, 114, 44);
+        /* transform: scale(150%); */
+        transform: scale(1,2);
+    }
+    div{
+        width: 200px;
+        height: 70px;
+        padding: 10px;
+        margin-left: 100px;
+        background-color: blueviolet;
+        text-align: center;
+    }
+    .div1{
+        background-color: aquamarine;
+        transform: skewX(20deg);
+    }
+    .div2{
+        background-color: brown;
+        transform: skewX(-20deg);
+    }
+    .div3{
+        background-color: aquamarine;
+        transform: skewY(20deg);
+    }
+    .div4{
+        background-color: brown;
+        transform: skewY(-20deg);
+    }
+    .demo1:hover{
+        background-color: aquamarine;
+        transform:translate(28px,20px)
+    }
+
+
+
+</style>
+<body>
+    <br><br>
+
+    <div class="with-scale">
+        Increase width and height 150%
+
+    </div>
+    <div class="demo1">
+        skew normal
+    </div>
+    <div class="div1">
+        Transform skewX 20deg
+
+    </div>
+    <div class="div2">
+        Transform skewX -20deg
+
+    </div>
+    <div>
+        skew normal
+    </div>
+    <div class="div3">
+        Transform skewY 20deg
+
+    </div>
+    <div class="div4">
+        Transform skewY -20deg
+
+    </div>
+    
+</body>
+</html>
